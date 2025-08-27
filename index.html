@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <head>
+        <h1>Pomodoro</h1>
+    </head>
+    <main>
+        <section>
+            <div class="container">
+                <div class="buttons">
+                    <h2>
+                        Timer:<br><br>
+                        <span id="timer">25:00</span>
+                    </h2>                                        
+                    <button id="startBtn" onclick="startTimer()">Start</button>
+                    <button id="resetBtn" onclick="resetTimer()">Reset</button>
+                    <button id="stopBtn"  onclick="stopTimer()">Stop</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>2025 - Hideki1618</p>
+    </footer>
+    <script src="app.js">updateTimerDisplay();</script>
+</body>
+</html>
